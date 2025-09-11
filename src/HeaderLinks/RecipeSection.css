@@ -1,0 +1,120 @@
+*{
+    text-decoration: none;
+}
+.recipe-section-wrapper {
+  width: 100%;
+}
+
+/* Hero Section */
+.recipe-hero-wrapper {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  margin-bottom: 30px;
+}
+
+.recipe-hero-img {
+  width: 100%;
+  height: 125%;
+  object-fit: cover;
+  filter: brightness(75%);
+}
+
+.recipe-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 130%;
+  background: rgba(255, 255, 255, 0.55);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #1f1e1e;
+}
+
+.recipe-hero-title {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.recipe-hero-subtitle {
+  font-size: 1.2rem;
+}
+
+/* Recipe List Section */
+.recipe-list-section {
+  padding: 100px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.recipe-section-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff6b00;
+}
+
+.recipe-section-underline {
+  width: 50px;
+  height: 3px;
+  background: #ff6b00;
+  margin: 0 auto 30px auto;
+  border-radius: 2px;
+}
+
+.recipe-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Recipe Card */
+.recipe-card-link {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  display: block;
+}
+
+.recipe-card-link:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.recipe-card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.recipe-card-title {
+  padding: 12px;
+  font-size: 1rem;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.recipe-card-link:hover .recipe-card-title {
+  color: orange;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .recipe-hero-title { font-size: 2.2rem; }
+  .recipe-hero-subtitle { font-size: 1rem; }
+  .recipe-card-img { height: 150px; }
+}
+
+@media (max-width: 480px) {
+  .recipe-hero-title { font-size: 1.8rem; }
+  .recipe-hero-subtitle { font-size: 0.9rem; }
+  .recipe-card-img { height: 130px; }
+}

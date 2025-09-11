@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Playfair Display', serif;
+}
+
+.header {
+  width: 100%;
+  background-color: #ff6b00;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.header.scrolled {
+  background-color: rgba(255, 107, 0, 0.85);
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 43px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  transition: max-height 0.3s ease;
+}
+
+.nav-item {
+  position: relative;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  padding: 5px 0;
+}
+
+.nav-item .underline {
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover .underline {
+  width: 100%;
+}
+
+/* Admin Login button */
+.admin-login-btn {
+  background-color: #fff;
+  color: #ff6b00;
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.admin-login-btn:hover {
+  background-color: #ffe5b4;
+  transform: scale(1.05);
+}
+
+.desktop-login {
+  display: inline-block;
+}
+.mobile-login {
+  display: none;
+}
+
+/* Menu toggle for mobile */
+.menu-toggle {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #fff;
+}
+
+@media screen and (max-width: 850px) {
+  .nav-links {
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background-color: rgba(255, 107, 0, 0.85);
+    max-height: 0;
+    overflow: hidden;
+    padding: 0;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    max-height: 500px;
+    padding: 20px 0;
+  }
+
+  .nav-item {
+    font-size: 20px;
+    text-align: center;
+    padding: 12px 0;
+  }
+
+  .desktop-login {
+    display: none;
+  }
+
+  .mobile-login {
+    display: block;
+    margin: 12px auto;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+.hero-section {
+  padding-top: 90px;
+}

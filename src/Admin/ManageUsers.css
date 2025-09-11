@@ -1,0 +1,95 @@
+.manage-users-container {
+    padding: 0px 60px;
+  background-color: #ffffff;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Header */
+.manage-users-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 15px;
+}
+
+.manage-users-header h1 {
+  font-size: 28px;
+  color: #ff6b00;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #666;
+}
+
+/* Summary */
+.manage-users-summary {
+  background-color: #fff3e6;
+  border-left: 5px solid #ff6b00;
+  padding: 8px 20px;
+  border-radius: 4px;
+  margin-bottom: 25px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Table Wrapper */
+.manage-users-table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table */
+.manage-users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.manage-users-table th {
+  background-color: #ff6b00;
+  color: white;
+  padding: 12px 15px;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.manage-users-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+  text-align: center;
+}
+
+.manage-users-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.manage-users-table tr:hover {
+  background-color: #fff0e0;
+  transition: background 0.3s ease;
+}
+
+/* Delete Button */
+.delete-button {
+  color: white;
+  background-color: orangered;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.delete-button:hover {
+  transform: scale(1.2);
+  background-color: #ff5722;
+}

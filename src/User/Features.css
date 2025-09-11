@@ -1,0 +1,81 @@
+/* Features.css */
+.feature-section {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 1.5rem;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6); /* dark transparent overlay */
+  z-index: 1;
+}
+
+.feature-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 700px;
+  color: #fff;
+}
+
+.feature-content h2 {
+  font-size: 2.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.feature-content p {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  color: #d1d5db;
+}
+
+.explore-btn {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ff6b00;
+  color: #fff;
+  padding: 0.75rem 1.75rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.explore-btn:hover {
+  background-color: #ff8c42;
+  transform: scale(1.05);
+}
+
+.explore-btn .arrow {
+  margin-left: 0.5rem;
+  font-size: 1.25rem;
+  transition: transform 0.3s;
+}
+
+.explore-btn:hover .arrow {
+  transform: translateX(0.25rem);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .feature-content h2 {
+    font-size: 2rem;
+  }
+
+  .feature-content p {
+    font-size: 1rem;
+  }
+}

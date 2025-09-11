@@ -1,0 +1,127 @@
+.category-p {
+  background: #fdfdfd;
+  padding: 21px 60px;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Header */
+.header-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.header-bar h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #ff2f00;
+  margin: 0;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Form - stacked vertically */
+.category-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.form-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.form-field input,
+.form-field textarea {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  background-color: orangered;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  width: fit-content;
+}
+
+button:hover {
+  background-color: #ff5722;
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.category-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.category-table th,
+.category-table td {
+  border: 1px solid #eee;
+  padding: 10px 12px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.category-table th {
+  background-color: #ffedd5;
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Action buttons */
+.edit-btn,
+.delete-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.edit-btn {
+  color: #007bff;
+}
+
+.delete-btn {
+  color: #ff0000;
+}
+
+.edit-btn:hover,
+.delete-btn:hover {
+  transform: scale(1.2);
+}
+
+/* Error messages */
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 2px;
+}

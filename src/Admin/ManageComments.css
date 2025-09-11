@@ -1,0 +1,153 @@
+.comments-container {
+  padding: 0px 60px;
+  background-color: #ffffff;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Header */
+.comments-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 15px;
+}
+
+.comments-header h1 {
+  font-size: 28px;
+  color: #ff6b00;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #666;
+}
+
+/* Summary */
+.comments-summary {
+  background-color: #fff3e6;
+  border-left: 5px solid #ff6b00;
+  padding: 8px 20px;
+  border-radius: 4px;
+  margin-bottom: 25px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Form */
+.comments-form {
+  background-color: #fff3e6;
+  border: 1px solid #ff6b00;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.comments-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comments-form input,
+.comments-form textarea {
+  padding: 10px 12px;
+  border: 1px solid #ff6b00;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.comments-form input:focus,
+.comments-form textarea:focus {
+  border-color: #ff6b00;
+  box-shadow: 0 0 6px rgba(255, 107, 0, 0.3);
+}
+
+.comments-form button {
+  width: 150px;
+  padding: 10px;
+  background-color: #ff6b00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.comments-form button:hover {
+  transform: scale(1.05);
+  background-color: #ff5722;
+}
+
+/* Table Wrapper */
+.comments-table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table */
+.comments-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.comments-table th {
+  background-color: #ff6b00;
+  color: white;
+  padding: 12px 15px;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.comments-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+  text-align: center;
+}
+
+.comments-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.comments-table tr:hover {
+  background-color: #fff0e0;
+  transition: background 0.3s ease;
+}
+
+/* Delete Button */
+.delete-btn {
+  color: white;
+  background-color: orangered;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+  background-color: #ff5722;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .comments-container {
+    padding: 0 20px;
+  }
+
+  .comments-form button {
+    width: 100%;
+  }
+}

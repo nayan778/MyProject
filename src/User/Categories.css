@@ -1,0 +1,100 @@
+.categories-section {
+    padding: 4rem 2rem;
+    background: #fff;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categories-title {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-weight: 700;
+    color: #ff6b00;
+    position: relative;
+  
+}
+
+.categories-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #ff6b00;
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    justify-items: center;
+}
+
+.category-card {
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.category-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 1rem;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.category-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Hover effect only on image zoom */
+.category-card:hover .category-img img {
+    transform: scale(1.15);
+}
+
+
+.category-card p {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.category-card:hover p {
+    color: #ff6b00;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .categories-title {
+        font-size: 1.8rem;
+    }
+
+    .category-img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .categories-grid {
+        gap: 1.5rem;
+    }
+
+    .category-img {
+        width: 100px;
+        height: 100px;
+    }
+}

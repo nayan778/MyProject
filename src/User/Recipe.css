@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600;700&display=swap');
+
+.updated-recipe-section {
+    padding: 4.5rem 1.5rem;
+    background-color: #fff8f0;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+}
+
+.recipe-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.updated-category-block {
+    margin-bottom: 4rem;
+}
+
+.updated-category-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    color: #ff6f3c;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+}
+
+.updated-category-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #ff6f3c;
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+.updated-recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.updated-recipe-card {
+    background-color: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.updated-recipe-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.updated-recipe-card:hover .updated-recipe-title {
+    color: #ff6f3c;
+    transition: 0.4s;
+}
+
+.updated-recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.updated-recipe-card:hover img {
+    transform: scale(1.05);
+}
+
+.updated-recipe-info {
+    padding: 1rem;
+    text-align: center;
+}
+
+.updated-stars {
+    color: #ff6f3c;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.updated-recipe-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+    .updated-recipe-card img {
+        height: 180px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .updated-category-title {
+        font-size: 2rem;
+    }
+
+    .updated-recipe-title {
+        font-size: 1rem;
+    }
+
+    .updated-recipe-card img {
+        height: 160px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .updated-recipe-grid {
+        gap: 1rem;
+    }
+}
