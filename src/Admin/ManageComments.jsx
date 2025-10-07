@@ -6,19 +6,16 @@ import axios from "axios";
 const CommentsManagement = ({ comments, setComments }) => {
   const token = "sWkH130Vmz9q0GBi";
 
-  // Static placeholder comments
-  const staticComments = [
-    { _id: "static1", Name: "John Doe", Email: "john@example.com", YourMessage: "Delicious and easy to make!" },
-    { _id: "static2", Name: "Jane Smith", Email: "jane@example.com", YourMessage: "Loved the texture!" },
-    { _id: "static3", Name: "Admin", Email: "admin@example.com", YourMessage: "Perfectly spiced." },
-  ];
-
   useEffect(() => {
-    // Fetch API comments once
+    const staticComments = [
+      { _id: "static1", Name: "John Doe", Email: "john@example.com", YourMessage: "Delicious and easy to make!" },
+      { _id: "static2", Name: "Jane Smith", Email: "jane@example.com", YourMessage: "Loved the texture!" },
+      { _id: "static3", Name: "Admin", Email: "admin@example.com", YourMessage: "Perfectly spiced." },
+    ];
+
     axios
       .get("https://generateapi.techsnack.online/api/CommentsManagement", { headers: { Authorization: token } })
       .then((res) => {
-        // Merge static + API comments
         setComments([...staticComments, ...res.data.Data]);
       })
       .catch((err) => console.log(err));
@@ -29,10 +26,10 @@ const CommentsManagement = ({ comments, setComments }) => {
       setComments(comments.filter((item) => item._id !== id));
       return;
     }
+
     axios
       .delete(`https://generateapi.techsnack.online/api/CommentsManagement/${id}`, { headers: { Authorization: token } })
       .then(() => {
-        // Remove deleted comment from state
         setComments(comments.filter((item) => item._id !== id));
       })
       .catch((err) => console.log(err));
@@ -61,7 +58,8 @@ const CommentsManagement = ({ comments, setComments }) => {
             </tr>
           </thead>
           <tbody>
-            {comments.map((item, index) => (
+            {
+              comments.map((item, index) => (
               <tr key={item._id}>
                 <td>{index + 1}</td>
                 <td>{item.Name}</td>

@@ -2,6 +2,7 @@
     padding: 4rem 2rem;
     background: #fff;
     font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #fffaf0, #ffe8d6);
 }
 
 .container {
@@ -16,7 +17,6 @@
     font-weight: 700;
     color: #ff6b00;
     position: relative;
-  
 }
 
 .categories-title::after {
@@ -27,13 +27,14 @@
     background: #ff6b00;
     margin: 0.5rem auto 0;
     border-radius: 2px;
-}
 
+}
 .categories-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 2rem;
     justify-items: center;
+
 }
 
 .category-card {
@@ -58,7 +59,6 @@
     transition: transform 0.4s ease;
 }
 
-/* Hover effect only on image zoom */
 .category-card:hover .category-img img {
     transform: scale(1.15);
 }
@@ -76,7 +76,6 @@
     color: #ff6b00;
 }
 
-/* Responsive */
 @media screen and (max-width: 768px) {
     .categories-title {
         font-size: 1.8rem;

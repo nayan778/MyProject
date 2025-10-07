@@ -1,6 +1,7 @@
 // Login.jsx
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { FaUser, FaLock } from "react-icons/fa";
 import "./Login.css";
 
 const Login = ({ setUserType }) => {
@@ -27,20 +28,29 @@ const Login = ({ setUserType }) => {
       <form className="updated-login-card" onSubmit={handleLogin}>
         <h2 className="login-title">Welcome Back</h2>
         {errorMsg && <p className="login-error">{errorMsg}</p>}
-        <input
-          type="text"
-          placeholder="Username"
-          value={username}
-          onChange={(e) => setUsername(e.target.value)}
-          required
-        />
-        <input
-          type="password"
-          placeholder="Password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-        />
+
+        <div className="input-group">
+          <span className="input-icon"><FaUser /></span>
+          <input
+            type="text"
+            placeholder="Username"
+            value={username}
+            onChange={(e) => setUsername(e.target.value)}
+            required
+          />
+        </div>
+
+        <div className="input-group">
+          <span className="input-icon"><FaLock /></span>
+          <input
+            type="password"
+            placeholder="Password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            required
+          />
+        </div>
+
         <button type="submit">Login</button>
       </form>
     </div>

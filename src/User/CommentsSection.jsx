@@ -15,7 +15,6 @@ const CommentsSection = () => {
     setSuccessMessage("✅ Your comment has been submitted for review.");
     setCommentText("");
     setCommentName("");
-
     setTimeout(() => setSuccessMessage(""), 3000);
   };
 
@@ -24,7 +23,7 @@ const CommentsSection = () => {
       <div className="comments-box-card">
         <h2 className="comments-box-title">Share Your Thoughts</h2>
 
-        <form className="comments-box-form" onSubmit={handleSubmit}>
+         <form className="comments-box-form" onSubmit={handleSubmit}>
           <input
             type="text"
             placeholder="Your Name"

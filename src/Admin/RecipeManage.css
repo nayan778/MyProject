@@ -3,15 +3,18 @@
   padding: 20px;
   background: #f9f9f9;
   min-height: 100vh;
-  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 
 .recipe-management h2 {
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 700;
   color: #ff6600;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
   text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /* ---------- FORM ---------- */
@@ -21,6 +24,7 @@
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   margin-bottom: 30px;
+  box-sizing: border-box;
 }
 
 .form-group {
@@ -36,7 +40,7 @@
 
 .form-group input,
 .form-group textarea {
-  width: 96%;
+  width: 100%;
   padding: 12px 14px;
   border: 1px solid #ddd;
   border-radius: 8px;
@@ -45,6 +49,7 @@
   transition: 0.3s;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   color: #333;
+  box-sizing: border-box;
 }
 
 /* Placeholder */
@@ -61,11 +66,11 @@
   box-shadow: 0 0 5px rgba(255, 102, 0, 0.3);
 }
 
-/* Error message */
 .error {
   font-size: 13px;
   color: #e53935;
   margin-top: 5px;
+  margin-left: 4px;
 }
 
 /* Ingredient Row */
@@ -91,6 +96,7 @@
   align-items: center;
   justify-content: center;
   transition: 0.3s;
+  box-sizing: content-box;
 }
 
 .add-btn {
@@ -124,6 +130,7 @@
   transition: 0.3s;
   display: block;
   margin-top: 10px;
+  width: 100%;
 }
 
 .submit-btn:hover {
@@ -133,6 +140,10 @@
 /* ---------- RECIPES LIST ---------- */
 .recipe-list {
   margin-top: 30px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
 }
 
 .recipe-list h3 {
@@ -141,6 +152,7 @@
   margin-bottom: 18px;
   color: #333;
   text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .recipe-card {
@@ -153,6 +165,7 @@
   gap: 20px;
   align-items: flex-start;
   transition: transform 0.3s, box-shadow 0.3s;
+  flex-wrap: wrap;
 }
 
 .recipe-card:hover {
@@ -165,6 +178,7 @@
   height: 140px;
   border-radius: 10px;
   object-fit: cover;
+  flex-shrink: 0;
 }
 
 .recipe-card h4 {
@@ -177,6 +191,8 @@
   font-size: 14px;
   margin-bottom: 6px;
   color: #555;
+  word-break: break-word;
+  white-space: pre-line;
 }
 
 /* Actions inside card */
@@ -185,6 +201,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .edit-btn,
@@ -282,17 +299,8 @@
   background: #d32f2f;
 }
 
-/* ---------- RESPONSIVE ---------- */
-@media (max-width: 768px) {
-  .recipe-form {
-    padding: 18px;
-  }
-
-  .form-group input,
-  .form-group textarea {
-    width: 100%;
-  }
-
+/* ------------------ MEDIA QUERIES ------------------ */
+@media (max-width: 1024px) {
   .recipe-card {
     flex-direction: column;
     align-items: center;
@@ -301,30 +309,28 @@
 
   .recipe-card img {
     width: 100%;
-    max-width: 250px;
+    max-width: 280px;
     height: auto;
   }
 
   .actions {
     flex-direction: row;
     justify-content: center;
-    margin-top: 10px;
-  }
-
-  .recipe-table th,
-  .recipe-table td {
-    padding: 10px;
-    font-size: 13px;
-  }
-
-  .table-actions {
-    justify-content: center;
+    margin-left: 0;
+    margin-top: 15px;
     width: 100%;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .recipe-form {
+    padding: 20px;
   }
 
-  .recipe-table td {
-    text-align: center;
-    /* table cell center */
+  .submit-btn {
+    font-size: 16px;
+    padding: 14px 20px;
   }
 }
 
@@ -341,5 +347,12 @@
 
   .submit-btn {
     width: 100%;
+  }
+
+  /* Ingredient buttons smaller on mobile */
+  .add-btn,
+  .remove-btn {
+    padding: 6px 8px;
+    font-size: 12px;
   }
 }

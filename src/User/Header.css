@@ -75,9 +75,7 @@
 
 .nav-item:hover .underline {
   width: 100%;
-}
-
-/* Admin Login button */
+} 
 .admin-login-btn {
   background-color: #fff;
   color: #ff6b00;
@@ -87,21 +85,13 @@
   cursor: pointer;
   transition: all 0.3s ease;
   text-align: center;
+  margin-left: 20px;
 }
 
 .admin-login-btn:hover {
   background-color: #ffe5b4;
   transform: scale(1.05);
-}
-
-.desktop-login {
-  display: inline-block;
-}
-.mobile-login {
-  display: none;
-}
-
-/* Menu toggle for mobile */
+} 
 .menu-toggle {
   display: none;
   font-size: 30px;
@@ -109,23 +99,23 @@
   color: #fff;
 }
 
-@media screen and (max-width: 850px) {
+@media screen and (max-width: 910px) {
   .nav-links {
     position: absolute;
     top: 90px;
     left: 0;
     width: 100%;
     flex-direction: column;
-    background-color: rgba(255, 107, 0, 0.85);
+    background-color: rgba(255, 107, 0, 0.95);
     max-height: 0;
-    overflow: hidden;
+    overflow: hidden; 
     padding: 0;
     transition: max-height 0.3s ease, padding 0.3s ease;
     z-index: 999;
   }
 
   .nav-links.active {
-    max-height: 500px;
+    max-height: 600px;
     padding: 20px 0;
   }
 
@@ -135,13 +125,8 @@
     padding: 12px 0;
   }
 
-  .desktop-login {
-    display: none;
-  }
-
-  .mobile-login {
-    display: block;
-    margin: 12px auto;
+  .admin-login-btn {
+    margin: 12px auto 0;
   }
 
   .menu-toggle {

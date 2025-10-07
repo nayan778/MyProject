@@ -1,40 +1,39 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .updated-login-wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  /* background: linear-gradient(135deg, #ff6900, #ff9c00); */
+  background: #f7f7f7;
   font-family: "Poppins", sans-serif;
   padding: 20px;
-  animation: gradientShift 15s ease infinite;
-}
-
-/* Smooth gradient animation */
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
 }
 
 .updated-login-card {
   background: #fff;
   padding: 45px 35px;
-  border-radius: 16px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(255, 105, 0, 0.2);
   width: 100%;
   max-width: 420px;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
+  text-align: center;
+  border: .5px solid #ff6900;
 }
 
 .updated-login-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 45px rgba(255, 105, 0, 0.3);
 }
 
 .login-title {
-  text-align: center;
   margin-bottom: 30px;
   color: #ff6900;
   font-size: 28px;
@@ -44,32 +43,52 @@
 
 .login-error {
   color: #e74c3c;
-  text-align: center;
   margin-bottom: 15px;
   font-weight: 500;
   font-size: 0.95rem;
 }
 
-.updated-login-card input {
+/* Input Group */
+.input-group {
+  position: relative;
   width: 100%;
-  padding: 14px 16px;
   margin-bottom: 22px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 16px 14px 45px;
+  /* extra left padding for icon */
   border-radius: 10px;
   border: 1px solid #ddd;
   outline: none;
   font-size: 16px;
   transition: all 0.3s ease;
+  background: #fff;
 }
 
-.updated-login-card input:focus {
+.input-group input:focus {
   border-color: #ff6900;
   box-shadow: 0 0 8px rgba(255, 105, 0, 0.4);
 }
 
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #ff6900;
+  /* orange icon inside */
+  font-size: 18px;
+  pointer-events: none;
+  /* so click goes to input */
+}
+
+/* Button */
 .updated-login-card button {
   width: 100%;
   padding: 14px 0;
-  background-color: #ff6900;
+  background: linear-gradient(135deg, #ff6900, #ff8533);
   color: #fff;
   border: none;
   border-radius: 10px;
@@ -80,8 +99,8 @@
 }
 
 .updated-login-card button:hover {
-  background-color: #ff8533;
-  transform: scale(1.03);
+  background: linear-gradient(135deg, #ff8533, #ff9c00);
+  transform: scale(1.05);
 }
 
 /* Responsive */
@@ -94,7 +113,7 @@
     font-size: 24px;
   }
 
-  .updated-login-card input {
+  .input-group input {
     font-size: 15px;
   }
 

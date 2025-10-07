@@ -25,6 +25,7 @@ const Header = () => {
   return (
     <header className={`header ${scrolled ? "scrolled" : ""}`}>
       <div className="header-container">
+        {/* Logo */}
         <Link to="/" className="logo">
           TasteTrove
         </Link>
@@ -42,26 +43,17 @@ const Header = () => {
             </Link>
           ))}
 
-          {/* Mobile Admin Login button */}
           <div
-            className="admin-login-btn mobile-login"
+            className="admin-login-btn"
             onClick={() => {
               navigate("/login");
               setMenuOpen(false);
             }}
           >
-            Admin Login
+          Login
           </div>
         </nav>
-
-        {/* Desktop Admin Login button */}
-        <div
-          className="admin-login-btn desktop-login"
-          onClick={() => navigate("/login")}
-        >
-          Login
-        </div>
-
+  
         <div
           className="menu-toggle"
           onClick={() => setMenuOpen((prev) => !prev)}

@@ -26,7 +26,6 @@ function Popular() {
   return (
     <>
       <Header />
-
       <section className="popular-section">
         <div className="popular-container">
           <h1 className="popular-title">Popular Recipes</h1>
