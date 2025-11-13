@@ -211,7 +211,7 @@ const RecipeManagement = () => {
                 <FaEdit />
               </button>
               <button
-                className="delete-btn"
+                className="delete-btn-1"
                 onClick={() => deleteRecipe(recipe._id || recipe.id)}
               >
                 <FaTrash />

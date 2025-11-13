@@ -205,7 +205,7 @@
 }
 
 .edit-btn,
-.delete-btn {
+.delete-btn-1 {
   border: none;
   padding: 8px 10px;
   border-radius: 6px;
@@ -223,16 +223,15 @@
   background: #43a047;
 }
 
-.delete-btn {
+.delete-btn-1 {
   background: #f44336;
   color: #fff;
 }
 
-.delete-btn:hover {
+.delete-btn-1:hover {
   background: #d32f2f;
 }
 
-/* ---------- TABLE ---------- */
 .recipe-table-wrapper {
   width: 100%;
   overflow-x: auto;
@@ -290,16 +289,15 @@
   background: #43a047;
 }
 
-.table-actions .delete-btn {
+.table-actions .delete-btn-1 {
   background: #f44336;
   color: #fff;
 }
 
-.table-actions .delete-btn:hover {
+.table-actions .delete-btn-1:hover {
   background: #d32f2f;
 }
 
-/* ------------------ MEDIA QUERIES ------------------ */
 @media (max-width: 1024px) {
   .recipe-card {
     flex-direction: column;
@@ -349,7 +347,6 @@
     width: 100%;
   }
 
-  /* Ingredient buttons smaller on mobile */
   .add-btn,
   .remove-btn {
     padding: 6px 8px;

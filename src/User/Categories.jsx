@@ -27,6 +27,7 @@ const categories = [
     name: "Breakfast",
     img: "https://images.unsplash.com/photo-1493770348161-369560ae357d?w=500",
   },
+
 ];
 
 function Categories() {

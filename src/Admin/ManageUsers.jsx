@@ -1,6 +1,15 @@
 import React, { useState } from "react";
 import "./ManageUsers.css";
-import { FaTrash } from "react-icons/fa";
+import {
+  FaTrash,
+  FaUser,
+  FaEnvelope,
+  FaLock,
+  FaPhoneAlt,
+} from "react-icons/fa";
+import { RiUserFill } from "react-icons/ri";
+
+
 
 const ManageUsers = () => {
   const [users, setUsers] = useState([
@@ -25,6 +34,20 @@ const ManageUsers = () => {
       password: "test@123",
       phone: "9988776655",
     },
+    {
+      fullName: "Test User",
+      username: "test_user",
+      email: "test@example.com",
+      password: "test@123",
+      phone: "9988776655",
+    },
+    {
+      fullName: "Test User",
+      username: "test_user",
+      email: "test@example.com",
+      password: "test@123",
+      phone: "9988776655",
+    },
     
   ]);
 
@@ -36,54 +59,67 @@ const ManageUsers = () => {
 
   return (
     <div className="manage-users-container">
-      {/* Header */}
-      <div className="manage-users-header">
+      <div className="header-section">
         <h1>Manage Users</h1>
-        <p className="subtitle">View all registered users</p>
+        <p className="subtitle">View and manage registered users</p>
       </div>
 
-      {/* Summary */}
-      <div className="manage-users-summary">
-        <p>
-          <strong>Total Users:</strong> {users.length}
-        </p>
+      <div className="summary-bar">
+        <span>
+          Total Users: <strong>{users.length}</strong>
+        </span>
       </div>
 
-      {/* Users Table */}
-      <div className="manage-users-table-wrapper">
-        <table className="manage-users-table">
-          <thead>
-            <tr>
-              <th>#</th>
-              <th>Full Name</th>
-              <th>Username</th>
-              <th>Email</th>
-              <th>Password</th>
-              <th>Phone</th>
-              <th>Actions</th>
-            </tr>
-          </thead>
-          <tbody>
-            {users.map((user, index) => (
-              <tr key={index}>
-                <td>{index + 1}</td>
-                <td>{user.fullName}</td>
-                <td>{user.username}</td>
-                <td>{user.email}</td>
-                <td>{user.password}</td>
-                <td>{user.phone}</td>
-                <td>
-                  <button
-                    className="delete-button"
-                    onClick={() => handleDelete(index)}
-                  >
-                    <FaTrash />
-                  </button>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <div className="cards-container">
+        {users.map((user, idx) => (
+          <div className="user-card" key={idx}>
+            <div className="card-top">
+              <div className="avatar-icon">
+                <RiUserFill size={28} />
+              </div>
+              <button className="delete-btn" onClick={() => handleDelete(idx)}>
+                <FaTrash />
+              </button>
+            </div>
+            <div className="card-body">
+              <div className="info-row">
+                <FaUser className="info-icon" />
+                <div className="info-text">
+                  <span className="label">Full Name</span>
+                  <span className="value">{user.fullName}</span>
+                </div>
+              </div>
+              <div className="info-row">
+                <FaUser className="info-icon" />
+                <div className="info-text">
+                  <span className="label">Username</span>
+                  <span className="value">{user.username}</span>
+                </div>
+              </div>
+              <div className="info-row">
+                <FaEnvelope className="info-icon" />
+                <div className="info-text">
+                  <span className="label">Email</span>
+                  <span className="value">{user.email}</span>
+                </div>
+              </div>
+              <div className="info-row">
+                <FaLock className="info-icon" />
+                <div className="info-text">
+                  <span className="label">Password</span>
+                  <span className="value">{user.password}</span>
+                </div>
+              </div>
+              <div className="info-row">
+                <FaPhoneAlt className="info-icon" />
+                <div className="info-text">
+                  <span className="label">Phone</span>
+                  <span className="value">{user.phone}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
       </div>
     </div>
   );

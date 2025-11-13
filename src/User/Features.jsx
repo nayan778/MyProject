@@ -6,7 +6,7 @@ function Features() {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
-    const currentElement = contentRef.current; // ✅ store ref in a variable
+    const currentElement = contentRef.current;  
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -23,7 +23,7 @@ function Features() {
     }
 
     return () => {
-      if (currentElement) observer.unobserve(currentElement); // ✅ use stored ref
+      if (currentElement) observer.unobserve(currentElement); 
     };
   }, []);
 
